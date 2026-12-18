@@ -1,0 +1,5 @@
+Mở một file HTML bằng Chrome hoặc Edge. Lần đầu vẫn có dữ liệu để thử các tình huống.
+Chọn Làm mới → Đưa tất cả bàn về trống. Trên màn hình nhỏ, nút Làm mới là hình mũi tên tròn.
+Kết quả là 10/10 bàn trống, 0 bàn đang phục vụ, 0 bàn chờ thanh toán. Bếp và giỏ hàng trống. Thực đơn vẫn còn.
+Muốn mở bàn sau khi đặt lại trên Desktop, bấm ⇄ ở góc trên và chọn tài khoản Chạy bàn trong cùng tab.
+Mỗi bản chạy thử có dữ liệu riêng. Đặt lại chỉ áp dụng cho tab hiện tại.
